@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Graduate Admission Predictor</title>
+    <script src="https://cdn.jsdelivr.net/npm/onnxruntime-web/dist/ort.min.js"></script>
+    <script defer src="model.js"></script>
+  </head>
+
+  <body>
+    <h1>Graduate Admission Predictor</h1>
+
+    <p>Enter your details to predict the chance of admission:</p>
+
+    <form id="predictForm">
+      <label>GRE Score:<br /><input type="number" id="gre" required /></label
+      ><br />
+      <label
+        >TOEFL Score:<br /><input type="number" id="toefl" required /></label
+      ><br />
+      <label
+        >University Rating:<br /><input type="number" id="ur" required /></label
+      ><br />
+      <label
+        >SOP:<br /><input type="number" step="0.1" id="sop" required /></label
+      ><br />
+      <label
+        >LOR:<br /><input type="number" step="0.1" id="lor" required /></label
+      ><br />
+      <label
+        >GPA:<br /><input type="number" step="0.01" id="gpa" required /></label
+      ><br />
+      <label
+        >Research (0 or 1):<br /><input
+          type="number"
+          id="res"
+          required /></label
+      ><br /><br />
+
+      <button type="submit">Predict</button>
+    </form>
+
+    <h2 id="result"></h2>
+  </body>
+</html>
